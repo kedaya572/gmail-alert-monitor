@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "rules": [
+    {
+      "name": "gptproto-low-balance",
+      "enabled": true,
+      "from": [
+        "notifications@email.gptproto.com"
+      ],
+      "subjectIncludes": [
+        "balance",
+        "dropped"
+      ],
+      "bodyIncludes": [
+        "account balance has dropped",
+        "recharge your account",
+        "billing section"
+      ],
+      "threshold": 20,
+      "currency": "USD",
+      "search": {
+        "maxResults": 10,
+        "newerThanDays": 7
+      }
+    }
+  ]
+}

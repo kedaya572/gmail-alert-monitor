@@ -1,0 +1,35 @@
+{
+  "name": "gmail-alert-monitor",
+  "version": "0.1.0",
+  "description": "面向 OpenClaw + Telegram 场景的 Gmail 告警监控 Skill。支持 Gmail API OAuth、规则匹配、金额提取、JSON 输出与中文预警文案生成。",
+  "main": "scripts/run-openclaw-check.js",
+  "type": "commonjs",
+  "scripts": {
+    "auth:test": "node scripts/auth-test.js",
+    "check": "node scripts/check-alert.js",
+    "check:json": "node scripts/check-alert.js --json",
+    "debug:search": "node scripts/debug-search.js",
+    "build:message": "node scripts/build-alert-message.js",
+    "openclaw:check": "node scripts/run-openclaw-check.js",
+    "openclaw:check:json": "node scripts/run-openclaw-check.js --json",
+    "openclaw:dispatch": "node scripts/openclaw-dispatch.js",
+    "openclaw:dispatch:json": "node scripts/openclaw-dispatch.js --json",
+    "openclaw:send": "node scripts/openclaw-send.js",
+    "openclaw:send:json": "node scripts/openclaw-send.js --json"
+  },
+  "keywords": [
+    "gmail",
+    "gmail-api",
+    "alert",
+    "monitor",
+    "openclaw",
+    "telegram",
+    "skill"
+  ],
+  "author": "Shuimen / OpenClaw",
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "googleapis": "^144.0.0"
+  }
+}
